@@ -15,3 +15,6 @@ Thumbs.db
 **/.env
 **/.env.*
 
+
+# TTS 生成的音频文件
+*.mp3
